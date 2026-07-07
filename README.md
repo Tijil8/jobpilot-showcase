@@ -55,7 +55,13 @@ def score_role(jd_text: str, resume_text: str) -> float:
 
 ## Screenshots
 
-_Add screenshots / demo GIF here (landing page, match list, a tailored PDF, a drafted email)._
+**Scored review batch** — 234 roles scraped, filtered, and scored (heuristic + ML semantic), sorted by fit, each with a suggested action and a plain-English reason it matched:
+
+![Scored review batch](assets/01_scored_jobs.png)
+
+**LinkedIn scan (scored & enriched)** — 251 LinkedIn roles narrowed to product companies, enriched with company size and seniority, and scored end-to-end:
+
+![LinkedIn scored](assets/02_linkedin_scored.png)
 
 ---
 
