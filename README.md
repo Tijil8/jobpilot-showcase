@@ -4,7 +4,7 @@
 
 🔗 **Live:** [jobpilot-coral-nu.vercel.app](https://jobpilot-coral-nu.vercel.app)
 
-> This is the **public showcase** of JobPilot — it explains how the system works and shows selected pieces of the design. The full source lives in a private repository. Want to see it or run it? **[Request access →](mailto:tijiljha200@gmail.com?subject=JobPilot%20access%20request)** and I'll grant you read access.
+> This is the **public showcase** of JobPilot — it explains how the system works and shows selected pieces of the design. The full source lives in a private repository. Want to see it or run it? **[Request access →](mailto:tijiljha8@gmail.com?subject=JobPilot%20access%20request)** and I'll grant you read access.
 
 ---
 
@@ -61,6 +61,6 @@ _Add screenshots / demo GIF here (landing page, match list, a tailored PDF, a dr
 
 ## Want the full source?
 
-The complete implementation is private. **[Request access →](mailto:tijiljha200@gmail.com?subject=JobPilot%20access%20request)** — happy to grant read access or walk you through the code and architecture.
+The complete implementation is private. **[Request access →](mailto:tijiljha8@gmail.com?subject=JobPilot%20access%20request)** — happy to grant read access or walk you through the code and architecture.
 
 **Built by [Tijil Jha](https://linkedin.com/in/tijiljha).**
